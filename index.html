@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MORDAZ — Sánduches con carácter | Quito</title>
+  <meta name="description" content="MORDAZ. Sánduches de autor en Quito: ciabatta, focaccia, baguette y brioche. Muerde con estilo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#inicio">MORDAZ</a>
+    <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#panes">Panes</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#visita">Visítanos</a>
+    </nav>
+    <a class="nav__cta" href="#menu">Ver el menú</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <p class="hero__eyebrow">Sanduchería · Quito, Ecuador</p>
+      <h1 class="hero__title" aria-label="MORDAZ">
+        <span>M</span><span>O</span><span>R</span><span>D</span><span>A</span><span>Z</span>
+      </h1>
+
+      <!-- Sánduche en línea, eco del logo -->
+      <svg class="hero__sandwich" viewBox="0 0 320 150" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" aria-hidden="true">
+        <path d="M20 62 C20 22, 300 22, 300 62 L20 62 Z" fill="currentColor" stroke="none"/>
+        <path d="M75 34 l22 -12 M120 28 l22 -12 M165 28 l22 -12 M210 32 l22 -12" stroke="var(--champagne)" stroke-width="6"/>
+        <path d="M18 80 q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t42 0" />
+        <path d="M30 98 l28 14 l28 -14 l28 14 l28 -14 l28 14 l28 -14 l28 14 l28 -14" stroke-width="6"/>
+        <path d="M22 126 C22 116, 298 116, 298 126 C298 138, 22 138, 22 126 Z" fill="currentColor" stroke="none"/>
+      </svg>
+
+      <p class="hero__tagline">Sánduches con <em>carácter</em>. Pan artesanal, ingredientes de autor y una mordida que no se olvida.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#menu">Explorar el menú</a>
+        <a class="btn btn--line" href="#visita">Cómo llegar</a>
+      </div>
+    </section>
+
+    <!-- ===== PANES ===== -->
+    <section class="panes" id="panes">
+      <p class="panes__label">Elige tu pan</p>
+      <ul class="panes__list">
+        <li>Ciabatta</li>
+        <li>Focaccia</li>
+        <li>Baguette</li>
+        <li>Brioche</li>
+      </ul>
+    </section>
+
+    <!-- ===== MENÚ ===== -->
+    <section class="menu" id="menu">
+      <header class="menu__head">
+        <h2 class="section-title">El Menú</h2>
+        <p class="section-sub">Todos los sánduches se acompañan de chips mixtas de vegetales.</p>
+        <div class="menu__tabs" role="tablist" aria-label="Categorías del menú">
+          <button class="tab is-active" data-tab="sanduches" role="tab" aria-selected="true">Sánduches</button>
+          <button class="tab" data-tab="bebidas" role="tab" aria-selected="false">Bebidas</button>
+          <button class="tab" data-tab="extras" role="tab" aria-selected="false">Extras</button>
+        </div>
+      </header>
+
+      <!-- Sánduches -->
+      <div class="menu__panel is-active" data-panel="sanduches">
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 1</span>
+          <h3 class="card__name">Pollo</h3>
+          <p class="card__desc">Pollo al grill, mozzarella, tomates confitados, mayonesa de albahaca y rúcula.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 2</span>
+          <h3 class="card__name">Caprese</h3>
+          <p class="card__desc">Mozzarella, tomates confitados, albahaca, reducción de balsámico, cerezas asadas y pesto suave.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 3</span>
+          <h3 class="card__name">Cerdo</h3>
+          <p class="card__desc">Cerdo desmechado, queso brie, cebolla encurtida, pepinillos y salsa de café y arándanos.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 4</span>
+          <h3 class="card__name">Roast Beef</h3>
+          <p class="card__desc">Roast beef, gouda ahumado, tomates confitados, rúcula y mayonesa de miel y mostaza dijon.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 5</span>
+          <h3 class="card__name">Prosciutto</h3>
+          <p class="card__desc">Prosciutto, duraznos asados, burrata, rúcula y miel picante.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">Nº 6</span>
+          <h3 class="card__name">Lomo Sellado</h3>
+          <p class="card__desc">Lomo sellado, jamón serrano, burrata, albahaca y alioli trufado.</p>
+        </article>
+      </div>
+
+      <!-- Bebidas -->
+      <div class="menu__panel" data-panel="bebidas">
+        <ul class="simple-list">
+          <li>Gaseosas</li>
+          <li>Soda de naranja y arándanos</li>
+          <li>Limonada de frutos rojos</li>
+          <li>Limonada de hierbabuena</li>
+          <li>Limonada imperial</li>
+          <li>Limonada clásica</li>
+          <li>Aguas</li>
+          <li>Cervezas</li>
+          <li>Café</li>
+        </ul>
+      </div>
+
+      <!-- Extras -->
+      <div class="menu__panel" data-panel="extras">
+        <ul class="simple-list">
+          <li>Papas fritas</li>
+          <li>Salami</li>
+          <li>Aceitunas</li>
+          <li>Jamón de pernil</li>
+          <li>Queso parmesano</li>
+          <li>Queso fundido</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== NOSOTROS ===== -->
+    <section class="about" id="nosotros">
+      <div class="about__inner" data-reveal>
+        <h2 class="section-title section-title--light">Mordaz, adj.</h2>
+        <p class="about__def"><em>«Que tiene filo; incisivo, con carácter.»</em></p>
+        <p class="about__text">
+          Así son nuestros sánduches: directos, con personalidad y sin ingredientes tibios.
+          Pan horneado con calma, salsas hechas en casa y combinaciones que muerden de vuelta.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== VISITA ===== -->
+    <section class="visit" id="visita">
+      <h2 class="section-title">Visítanos</h2>
+      <div class="visit__grid">
+        <div data-reveal>
+          <h3>Ubicación</h3>
+          <p>Quito, Ecuador<br />[Tu dirección aquí]</p>
+        </div>
+        <div data-reveal>
+          <h3>Horario</h3>
+          <p>Lunes a sábado · 12:00 – 21:00<br />Domingo · 12:00 – 17:00</p>
+        </div>
+        <div data-reveal>
+          <h3>Pedidos</h3>
+          <p><a href="https://www.uber.com/ec/es/" target="_blank" rel="noopener">Uber</a> · <a href="https://www.pedidosya.com.ec/" target="_blank" rel="noopener">PedidosYa</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p class="footer__mark">MORDAZ</p>
+    <p class="footer__note">Muerde con estilo. © <span id="year"></span> Mordaz · Quito, Ecuador</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
